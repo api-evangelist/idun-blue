@@ -66,11 +66,15 @@
 
 Idun Blue is a Swedish platform that enables creators to sell courses, treatments, memberships, and manage websites, checkout, bookings, and email all in one place. It offers integrated tools for building an online presence, handling payments, scheduling appointments, and communicating with customers via email, targeting creators and small businesses seeking an all‑in‑one solution.
 
-**Areas:** Company
+**Areas:** Company · Platform · SaaS · Payments · Booking · Email
 
 ## Idun Blue on APIs.io
 
 Everything profiled for Idun Blue is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/idun-blue/](https://apis.io/providers/idun-blue/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Idun Blue API](https://apis.io/apis/idun-blue/idun-blue-api/) — Idun Blue provides a platform for creators to sell courses, treatments, memberships and manage website, checkout, bookings and email. Documentation is…
 
 ### Published properties
 
@@ -81,6 +85,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Idun Blue Domain Security](https://apis.io/security/idun-blue/idun-blue-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Idun Blue Plans Pricing](https://apis.io/plans/idun-blue/idun-blue-plans-pricing/)
 
 ## Where to find this API
 
@@ -96,7 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 7.6** — minimal · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
@@ -104,8 +114,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 4.8 |
-| Access clarity | 27.7 |
+| Developer ergonomics | 4.7 |
+| Access clarity | 17.0 |
 
 **Agent readiness 14.8** — agent-aware
 
@@ -137,8 +147,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 16.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/idun-blue/](https://apis.io/providers/idun-blue/).
 
